@@ -1,0 +1,51 @@
+Student Performance Analysis System Using Pure Python
+
+Introduction
+This project is a Student Performance Analysis System developed using pure Python.
+The program is used to store student details, calculate total marks, average,
+grade, and perform statistical analysis.
+
+Objectives
+• To implement class and objects in Python
+• To perform file handling using text file
+• To calculate total, average, and grade
+• To find class topper
+• To calculate subject average and statistics
+• To create menu driven program
+
+Features
+1. Add student details
+2. Display student details
+3. Search student by ID
+4. Find class topper
+5. Calculate average marks
+6. Save data to file
+7. Load data from file
+8. Statistical analysis
+
+Technologies Used
+Language: Python
+Editor: Visual Studio Code
+File Type: Text File (.txt)
+
+Concepts Used
+- Class and Object
+- Functions
+- Lists
+- File Handling
+- Loop
+- Conditional Statements
+
+Program Explanation
+Student class is created to store student information.
+Functions are used to add, display, search, and analyze students.
+File handling is used to save and load student data.
+Menu driven loop is used to run the program continuously.
+
+Output
+The program runs successfully.
+All operations like add, display, save, load, topper,
+and statistics are working correctly.
+
+Conclusion
+The Student Performance Analysis System is successfully implemented using Python.
